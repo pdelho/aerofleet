@@ -1,0 +1,14 @@
+# Enable in CLion: Settings > Editor > Inspections > C/C++ > General > Clang-Tidy
+Checks: >
+  -*,
+  bugprone-*,
+  cppcoreguidelines-pro-type-cstyle-cast,
+  cppcoreguidelines-virtual-class-destructor,
+  modernize-use-nodiscard,
+  modernize-use-override,
+  modernize-make-unique,
+  modernize-use-nullptr,
+  performance-*,
+  readability-container-size-empty,
+  -bugprone-easily-swappable-parameters
+HeaderFilterRegex: 'include/aerofleet/.*'

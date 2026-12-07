@@ -1,0 +1,7 @@
+# Illustrative data for learning purposes (NOT official specifications).
+id,name,manufacturer,rotor_diameter_m,max_speed_kmh,payload_kg,fuel_capacity_l,fuel_burn_lph,naval,latitude,longitude,altitude_m,status,fuel_l,callsign
+H135-01,H135,Airbus Helicopters,10.2,254,1500,700,220,false,40.4967,-3.4458,610,READY,,MEDEVAC1
+H145M-01,H145M,Airbus Helicopters,10.8,268,1800,900,260,false,37.4180,-5.8931,26,READY,,LAKOTA1
+NH90-01,NH90,NHIndustries,16.3,300,4000,2000,500,true,36.6450,-6.3494,27,READY,,NAVAL01
+H225M-01,H225M Caracal,Airbus Helicopters,16.2,262,5000,2200,550,false,41.6662,-1.0415,263,READY,,CARACAL1
+TIGER-01,Tiger HAD,Airbus Helicopters,13.0,280,2000,1500,420,false,38.9485,-1.8636,1100,READY,,TIGER01

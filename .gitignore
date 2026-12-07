@@ -1,0 +1,17 @@
+# Build trees (CLion uses cmake-build-*)
+build/
+cmake-build-*/
+out/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Runtime artefacts
+logs/
+*.log
+
+# Misc
+.DS_Store
+compile_commands.json

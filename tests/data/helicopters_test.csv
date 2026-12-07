@@ -1,0 +1,4 @@
+# Test fixture
+id,name,manufacturer,rotor_diameter_m,max_speed_kmh,payload_kg,fuel_capacity_l,fuel_burn_lph,naval,latitude,longitude,altitude_m,status,fuel_l,callsign
+T-HELI,Test Heli,TestCorp,12.0,260,2000,1000,250,false,40.5,-3.5,600,READY,,HELI1
+T-NAVAL,Test Naval,TestCorp,16.0,300,4000,2000,500,true,36.6,-6.3,20,READY,1000,NAVAL1

@@ -1,0 +1,8 @@
+# Illustrative data for learning purposes (NOT official specifications).
+id,name,manufacturer,role,wingspan_m,max_mach,payload_kg,fuel_capacity_l,fuel_burn_lph,latitude,longitude,altitude_m,status,fuel_l,callsign,weapon_stations
+A400M-01,A400M Atlas,Airbus Defence and Space,transport,42.4,0.72,37000,50500,6500,37.4180,-5.8931,26,READY,,ATLAS01,
+A400M-02,A400M Atlas,Airbus Defence and Space,transport,42.4,0.72,37000,50500,6500,40.2942,-3.7239,620,READY,25000,ATLAS02,
+C295-01,C295,Airbus Defence and Space,transport,25.81,0.46,9250,7700,1000,37.1749,-5.6159,88,READY,,CASA01,
+MRTT-01,A330 MRTT,Airbus Defence and Space,tanker,60.3,0.82,45000,111000,7500,40.2942,-3.7239,620,MAINTENANCE,,,
+EF-01,Eurofighter Typhoon,Eurofighter GmbH,fighter,10.95,2.0,0,6200,3500,38.9485,-1.8636,1100,READY,,VIPER01,13
+EF-02,Eurofighter Typhoon,Eurofighter GmbH,fighter,10.95,2.0,0,6200,3500,41.6662,-1.0415,263,READY,,VIPER02,13

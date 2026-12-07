@@ -1,0 +1,2 @@
+id,name,manufacturer,role,wingspan_m,max_mach,payload_kg,fuel_capacity_l,fuel_burn_lph,latitude,longitude,altitude_m
+X-1,Broken,TestCorp,transport,forty,0.7,30000,50000,6000,40.0,-3.0,600

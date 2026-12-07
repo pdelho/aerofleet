@@ -1,0 +1,5 @@
+# Test fixture
+id,name,manufacturer,role,wingspan_m,max_mach,payload_kg,fuel_capacity_l,fuel_burn_lph,latitude,longitude,altitude_m,status,fuel_l,callsign,weapon_stations
+T-TRANS,Test Transport,TestCorp,transport,40.0,0.7,30000,50000,6000,40.0,-3.0,600,READY,25000,TRANS1,
+T-FIGHT,Test Fighter,TestCorp,fighter,11.0,2.0,0,6000,3500,41.0,-1.0,300,READY,,,12
+T-DOWN,"Test, Grounded",TestCorp,transport,30.0,0.6,10000,10000,1500,38.0,-4.0,100,MAINTENANCE,,,
